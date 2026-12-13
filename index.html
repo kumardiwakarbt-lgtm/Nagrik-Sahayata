@@ -1,679 +1,460 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101d35">
-<meta name="description" content="Nagrik Sahayata helps citizens in Giridih, Jharkhand understand online government services, documentation, applications and citizen rights.">
-<title>Nagrik Sahayata | Citizen Services & Awareness</title>
+<meta name="description" content="Nagrik Sahayata - Citizen services, student opportunities, jobs, exams, farmer schemes and government information for Giridih, Jharkhand.">
+<meta name="theme-color" content="#102746">
+<title>Nagrik Sahayata | Citizen Service & Information Portal</title>
+
 <style>
-:root{--ink:#152238;--navy:#101d35;--navy2:#172b4b;--blue:#2563eb;--cyan:#19b6a4;--gold:#e8b75b;--muted:#69778c;--line:#e5eaf1;--soft:#f4f7fb;--white:#fff;--shadow:0 18px 55px rgba(16,29,53,.10)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.65;background:#fff}a{text-decoration:none;color:inherit}.container{width:min(1160px,91%);margin:auto}
-header{height:78px;position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(229,234,241,.9)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:850;letter-spacing:-.03em;font-size:17px}.brandmark{height:43px;width:43px;border-radius:13px;background:linear-gradient(145deg,#2563eb,#13a99a);display:grid;place-items:center;color:#fff;font-size:23px;box-shadow:0 8px 20px #2563eb35}.brand small{display:block;color:#7b8798;font-size:9px;letter-spacing:.18em;font-weight:800;margin-top:-2px}.navlinks{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:700;color:#526176}.navlinks a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:9px;padding:12px 19px;background:var(--blue);color:#fff;font-weight:750;font-size:13px;cursor:pointer;box-shadow:0 8px 18px #2563eb25;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(.96)}.btn.light{background:#fff;color:var(--navy);box-shadow:none}.btn.outline{background:transparent;color:#fff;border:1px solid #ffffff55;box-shadow:none}.hamb{display:none;background:none;border:0;font-size:25px;color:var(--navy)}
-.hero{position:relative;overflow:hidden;background:linear-gradient(116deg,#0e1b32 0%,#152c4d 57%,#0b5960 100%);color:white;padding:93px 0 86px}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff13;border-radius:50%;pointer-events:none}.hero:before{width:580px;height:580px;right:-130px;top:-270px}.hero:after{width:400px;height:400px;right:-40px;top:-180px}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:65px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid #ffffff35;border-radius:30px;background:#ffffff0d;color:#a7eee3;text-transform:uppercase;font-size:10px;letter-spacing:.16em;font-weight:850}.dot{width:7px;height:7px;border-radius:50%;background:#45d8bd;box-shadow:0 0 0 4px #45d8bd25}.hero h1{font-size:clamp(40px,5.4vw,66px);letter-spacing:-.055em;line-height:1.07;margin:23px 0 18px;max-width:700px}.hero h1 span{color:#69dfcc}.hero-copy{font-size:16px;line-height:1.8;color:#c6d4e4;max-width:600px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.hero-proof{display:flex;gap:22px;flex-wrap:wrap;margin-top:31px;color:#c4d1df;font-size:11px;font-weight:650}.hero-proof span:before{content:"✓";color:#69dfcc;margin-right:7px;font-weight:900}.hero-panel{background:#fff;color:var(--ink);border-radius:20px;padding:25px;box-shadow:0 28px 80px #07132680;position:relative}.panel-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.panel-top small{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#7c8a9c;font-weight:850}.status{font-size:10px;color:#0d8c7e;background:#e4f8f4;border-radius:20px;padding:5px 9px;font-weight:800}.hero-panel h3{font-size:20px;color:var(--navy);margin:0 0 4px;letter-spacing:-.03em}.hero-panel>p{font-size:12px;color:var(--muted);margin:0 0 18px}.service-mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mini{border:1px solid var(--line);background:#fbfcfe;border-radius:12px;padding:13px}.mini .emoji{font-size:21px}.mini b{display:block;font-size:12px;color:var(--navy);margin-top:5px}.mini small{font-size:10px;color:var(--muted)}
-.strip{border-bottom:1px solid var(--line);background:#fff}.strip-inner{display:grid;grid-template-columns:repeat(3,1fr);padding:20px 0;gap:20px}.strip-item{display:flex;align-items:center;gap:12px;justify-content:center;border-right:1px solid var(--line)}.strip-item:last-child{border:0}.strip-icon{width:34px;height:34px;border-radius:10px;background:#e9f5f4;display:grid;place-items:center;color:#087f75;font-size:16px}.strip-item b{display:block;font-size:12px;color:var(--navy)}.strip-item small{display:block;color:var(--muted);font-size:10px}
-section{padding:82px 0}.section-head{max-width:720px;text-align:center;margin:0 auto 42px}.kicker{font-size:10px;text-transform:uppercase;letter-spacing:.18em;font-weight:900;color:#07998d}.section-head h2{font-size:clamp(29px,3.8vw,43px);line-height:1.16;letter-spacing:-.045em;color:var(--navy);margin:11px 0 13px}.section-head p{font-size:14px;color:var(--muted);margin:0}.services{background:var(--soft)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid #e7edf4;border-radius:15px;padding:23px;transition:.22s;min-height:215px}.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cbd9eb}.card-icon{height:46px;width:46px;border-radius:13px;background:linear-gradient(145deg,#eaf1ff,#e4f8f5);display:grid;place-items:center;font-size:22px;margin-bottom:15px}.card h3{font-size:15px;color:var(--navy);margin:0 0 7px;letter-spacing:-.02em}.card p{font-size:12px;line-height:1.7;color:var(--muted);margin:0 0 13px}.card a{font-size:11px;color:var(--blue);font-weight:800}.card a:after{content:" →"}
-.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.process{padding:24px;border:1px solid var(--line);border-radius:15px;background:#fff}.process-no{font-size:11px;font-weight:900;letter-spacing:.12em;color:#07998d}.process h3{font-size:17px;color:var(--navy);margin:8px 0}.process p{font-size:13px;color:var(--muted);margin:0}.process .line{height:3px;width:38px;background:var(--gold);margin-top:18px;border-radius:5px}
-.awareness{background:var(--navy);color:#fff;position:relative;overflow:hidden}.awareness:after{content:"";position:absolute;width:500px;height:500px;border:1px solid #ffffff12;border-radius:50%;right:-230px;bottom:-300px}.awareness .section-head h2{color:#fff}.awareness .section-head p{color:#b9c9d9}.awareness .kicker{color:#69dfcc}.awareness-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;position:relative;z-index:1}.awareness-card{padding:22px;border:1px solid #ffffff22;background:#ffffff09;border-radius:14px}.awareness-card h3{margin:0 0 7px;color:#81e5d5;font-size:15px}.awareness-card p{margin:0;color:#c5d2df;font-size:12px;line-height:1.75}.commitment{margin-top:20px;border-radius:13px;padding:18px 21px;background:#ffffff12;border:1px solid #ffffff27;color:#e3edf6;font-size:13px}.commitment strong{color:#f3d18d}
-.faq{background:var(--soft)}.faq-list{max-width:850px;margin:auto}details{border:1px solid var(--line);background:#fff;border-radius:11px;padding:17px 19px;margin:10px 0}summary{font-size:13px;font-weight:800;color:var(--navy);cursor:pointer}details p{font-size:12px;color:var(--muted);margin:11px 0 0;line-height:1.75}
-.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:25px;align-items:stretch}.contact-card{background:linear-gradient(145deg,#132744,#0d5a61);border-radius:17px;padding:29px;color:#fff}.contact-card h3{font-size:24px;line-height:1.2;margin:0 0 10px;letter-spacing:-.03em}.contact-card>p{color:#c8d7e3;font-size:13px;margin:0 0 22px}.contact-detail{padding:13px 0;border-top:1px solid #ffffff25;font-size:13px;color:#e5edf5}.contact-detail b{display:block;color:#83e3d5;font-size:9px;text-transform:uppercase;letter-spacing:.14em;margin-bottom:3px}.contact-detail small{display:block;color:#afc0cf;font-size:10px}.contact-form{border:1px solid var(--line);border-radius:17px;padding:27px}.contact-form h3{margin:0 0 4px;color:var(--navy);font-size:20px}.contact-form>p{font-size:12px;color:var(--muted);margin:0 0 15px}.field{margin:12px 0}.field label{display:block;font-size:11px;font-weight:800;color:#45566d;margin-bottom:5px}input,select,textarea{width:100%;border:1px solid #dce4ed;border-radius:8px;padding:11px 12px;font:inherit;font-size:12px;color:var(--ink);background:#fff}textarea{min-height:90px;resize:vertical}.formhint{font-size:10px;color:var(--muted);margin-top:10px}
-footer{background:#091426;color:#aebdce;padding:28px 0 24px;font-size:11px}.footer-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer-top strong{color:#fff;font-size:13px}.footer-note{border-top:1px solid #ffffff1c;margin-top:18px;padding-top:15px;max-width:1000px;color:#8fa0b4;font-size:10px;line-height:1.8}
-@media(max-width:850px){.navlinks{display:none;position:absolute;left:0;right:0;top:78px;background:#fff;padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.hamb{display:block}.nav>.btn{display:none}.hero-grid{grid-template-columns:1fr;gap:35px}.hero{padding:68px 0}.hero-panel{max-width:540px}.cards{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.strip-inner{grid-template-columns:1fr;gap:12px}.strip-item{justify-content:flex-start;border-right:0}.process-grid{grid-template-columns:1fr}}
-@media(max-width:540px){section{padding:60px 0}.cards,.awareness-grid{grid-template-columns:1fr}.hero h1{font-size:42px}.hero-copy{font-size:14px}.hero-proof{gap:10px 16px}.service-mini{gap:8px}.mini{padding:10px}.section-head{margin-bottom:30px}}
+:root{
+  --navy:#102746;
+  --blue:#1769aa;
+  --teal:#12a99a;
+  --gold:#e8a83e;
+  --ink:#192b42;
+  --muted:#64748b;
+  --bg:#f3f6fb;
+  --white:#fff;
+  --line:#e4eaf2;
+  --shadow:0 5px 20px rgba(16,39,70,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);color:var(--ink);
+  line-height:1.55;
+}
+a{text-decoration:none}
+button,input{font:inherit}
+.topbar{
+  background:#0b1c32;color:#dbeafe;
+  padding:7px 5%;font-size:12px;
+  display:flex;justify-content:space-between;gap:10px;
+  flex-wrap:wrap;
+}
+header{
+  background:#fff;position:sticky;top:0;z-index:1000;
+  box-shadow:0 3px 15px rgba(0,0,0,.07);
+}
+.nav{
+  max-width:1250px;margin:auto;padding:12px 18px;
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+}
+.brand{display:flex;align-items:center;gap:10px;min-width:190px}
+.logo{
+  width:42px;height:42px;border-radius:12px;
+  display:grid;place-items:center;
+  color:#fff;font-size:22px;font-weight:bold;
+  background:linear-gradient(135deg,var(--blue),var(--teal));
+}
+.brand strong{display:block;color:var(--navy);font-size:16px}
+.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:1.2px}
+nav{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+nav a{font-size:12px;font-weight:700;color:#40536b}
+nav a:hover{color:var(--teal)}
+.nav-btn{
+  background:var(--blue);color:white!important;
+  padding:10px 14px;border-radius:8px;
+}
+.menu-btn{display:none;border:0;background:#edf4fa;padding:9px 12px;border-radius:8px;color:var(--navy)}
+.container{max-width:1200px;width:94%;margin:auto}
+.hero{
+  color:white;padding:58px 0 48px;
+  background:linear-gradient(115deg,#102746 0%,#123d5c 65%,#087c7c 100%);
+  position:relative;overflow:hidden;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.3fr .7fr;
+  align-items:center;gap:30px;
+}
+.kicker{
+  display:inline-block;padding:6px 11px;border-radius:30px;
+  border:1px solid #ffffff50;color:#b9f5e9;
+  font-size:10px;font-weight:bold;letter-spacing:1px;
+}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.12;margin:18px 0}
+.hero h1 span{color:#69e2d1}
+.hero p{color:#d7e6f4;font-size:14px;max-width:650px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}
+.btn{
+  display:inline-block;padding:11px 17px;border-radius:8px;
+  background:var(--blue);color:white;font-size:12px;font-weight:bold;
+}
+.btn-light{background:white;color:var(--navy)}
+.hero-info{
+  background:#ffffff13;border:1px solid #ffffff35;
+  padding:22px;border-radius:16px;backdrop-filter:blur(8px);
+}
+.hero-info h3{font-size:18px;margin-bottom:12px}
+.hero-info p{font-size:12px;margin-bottom:12px}
+.hero-points{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.hero-point{
+  padding:12px;background:#ffffff12;border-radius:9px;
+  font-size:12px;color:#fff;
+}
+.trust{
+  background:#fff;padding:13px 0;border-bottom:1px solid var(--line);
+}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.trust-item{text-align:center;font-size:11px;color:#52647a}
+.trust-item b{color:var(--teal);font-size:17px;display:block}
+section.content-section{padding:36px 0}
+.section-head{margin-bottom:19px}
+.section-head .eyebrow{
+  color:var(--teal);font-weight:bold;font-size:10px;
+  letter-spacing:1.5px;text-transform:uppercase;
+}
+.section-head h2{font-size:25px;color:var(--navy);margin:4px 0}
+.section-head p{font-size:12px;color:var(--muted)}
+.searchbar{
+  display:flex;gap:9px;margin:18px 0 15px;
+}
+.searchbar input{
+  width:100%;padding:13px 15px;border:1px solid var(--line);
+  border-radius:9px;background:white;outline:none;
+}
+.searchbar input:focus{border-color:var(--teal)}
+.searchbar button{
+  border:0;background:var(--navy);color:white;
+  padding:0 18px;border-radius:9px;font-weight:bold;
+}
+.category-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filter-btn{
+  border:1px solid var(--line);background:white;
+  color:#52647a;padding:8px 12px;border-radius:30px;
+  font-size:11px;font-weight:bold;cursor:pointer;
+}
+.filter-btn.active,.filter-btn:hover{
+  background:var(--navy);color:white;border-color:var(--navy)
+}
+.cards{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:13px;
+}
+.card{
+  background:#fff;border:1px solid var(--line);
+  border-radius:11px;padding:16px;
+  box-shadow:var(--shadow);min-width:0;
+  display:flex;flex-direction:column;align-items:flex-start;
+  transition:.2s;
+}
+.card:hover{transform:translateY(-3px);border-color:#b8d9e8}
+.card-icon{
+  width:36px;height:36px;border-radius:10px;
+  display:grid;place-items:center;font-size:19px;
+  background:#e8f5f5;margin-bottom:10px;
+}
+.card h3{font-size:14px;color:var(--navy);margin-bottom:5px}
+.card p{font-size:11px;color:var(--muted);line-height:1.55;flex:1}
+.card a{
+  color:#1769aa;font-size:11px;font-weight:bold;
+  margin-top:11px;display:inline-block;
+}
+.card a:hover{text-decoration:underline}
+.group-title{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;margin:28px 0 13px;
+  border-left:4px solid var(--teal);padding-left:11px;
+}
+.group-title h3{font-size:18px;color:var(--navy)}
+.group-title span{font-size:10px;color:var(--muted)}
+.highlight{
+  background:linear-gradient(110deg,#eaf6f6,#eef3fc);
+  border:1px solid #d9e9ed;padding:18px;border-radius:12px;
+  margin-top:20px;
+}
+.highlight h3{color:var(--navy);font-size:16px;margin-bottom:5px}
+.highlight p{color:#52647a;font-size:12px}
+.helpline-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:10px;
+}
+.helpline{
+  background:white;border:1px solid var(--line);
+  padding:13px;border-radius:10px;
+}
+.helpline b{font-size:19px;color:var(--blue);display:block}
+.helpline span{font-size:11px;color:var(--muted)}
+.helpline a{font-size:11px;color:var(--teal);font-weight:bold}
+.news-note{
+  border-left:4px solid var(--gold);
+  background:#fff8e9;padding:15px;border-radius:8px;
+  font-size:12px;color:#66502b;margin-top:15px;
+}
+.contact-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:15px;
+}
+.contact-box{
+  background:white;border:1px solid var(--line);
+  padding:20px;border-radius:12px;
+}
+.contact-box h3{font-size:17px;color:var(--navy);margin-bottom:8px}
+.contact-box p{font-size:12px;color:var(--muted);margin-bottom:10px}
+.contact-box a{color:var(--blue);font-weight:bold;font-size:12px}
+footer{background:#0c2039;color:#d6e3f1;padding:32px 0 15px}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:25px;
+}
+footer h3{color:#fff;font-size:15px;margin-bottom:10px}
+footer p,footer a{font-size:11px;color:#b8c9dc;line-height:1.8}
+footer a{display:block}
+.footer-bottom{
+  border-top:1px solid #ffffff25;margin-top:22px;padding-top:13px;
+  font-size:10px;color:#a9bbcf;text-align:center;
+}
+.disclaimer{
+  background:#fff4dd;color:#694f20;padding:13px;
+  font-size:11px;border-radius:8px;margin-top:15px;
+}
+.no-results{
+  display:none;background:white;padding:20px;border-radius:10px;
+  color:var(--muted);font-size:13px;text-align:center;
+}
+.backtop{
+  position:fixed;right:15px;bottom:15px;z-index:50;
+  border:0;border-radius:50%;width:42px;height:42px;
+  background:var(--teal);color:white;font-size:19px;cursor:pointer;
+}
+@media(max-width:900px){
+  .nav{flex-wrap:wrap}
+  nav{gap:9px}
+  nav a{font-size:11px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-grid{grid-template-columns:1fr  .8fr}
+}
+@media(max-width:650px){
+  .topbar{justify-content:center;text-align:center}
+  .nav{padding:10px 14px}
+  .menu-btn{display:block}
+  nav{display:none;width:100%;padding:10px 0 5px;flex-direction:column;align-items:stretch}
+  nav.open{display:flex}
+  nav a{padding:9px;border-bottom:1px solid var(--line);font-size:12px}
+  .hero{padding:38px 0}
+  .hero-grid{grid-template-columns:1fr;gap:20px}
+  .hero h1{font-size:34px}
+  .hero-info{padding:16px}
+  .trust-grid{grid-template-columns:repeat(2,1fr)}
+  section.content-section{padding:27px 0}
+  .section-head h2{font-size:21px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .card{padding:12px;min-height:145px}
+  .card h3{font-size:12px}
+  .card p{font-size:10px}
+  .card a{font-size:10px}
+  .card-icon{width:31px;height:31px;font-size:16px}
+  .helpline-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid>div:first-child{grid-column:1/-1}
+  .searchbar button{padding:0 12px;font-size:11px}
+}
+@media(max-width:360px){
+  .cards{grid-template-columns:1fr}
+}
 </style>
 </head>
+
 <body>
-<header><div class="container nav">
-<a class="brand" href="#home"><span class="brandmark">न</span><span>NAGRIK SAHAYATA<small>ONLINE SERVICES · CITIZEN AWARENESS</small></span></a>
-<nav class="navlinks" id="navlinks"><a href="#services">Services</a><a href="#how">How it works</a><a href="#awareness">Citizen awareness</a><a href="#latest-updates">Latest Updates</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
-<a class="btn" href="#contact">Get assistance</a><button class="hamb" aria-label="Open navigation" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
-</div></header>
-<main id="home">
-<section class="hero"><div class="container hero-grid">
-<div><div class="eyebrow"><span class="dot"></span> Citizen-first digital assistance · Giridih</div>
-<h1>Making public services <span>simpler for every citizen.</span></h1>
-<p class="hero-copy">Nagrik Sahayata helps people navigate online government services, understand documentation and application processes, and become more informed about their rights. Clear guidance. Responsible support. Greater awareness.</p>
-<div class="actions"><a class="btn" href="#services">Explore our services</a><a class="btn outline" href="#awareness">Know your rights</a></div>
-<div class="hero-proof"><span>Transparent guidance</span><span>Citizen-focused support</span><span>Privacy-conscious approach</span></div></div>
-<div class="strip">
-<!-- PANCHAYAT AND CITIZEN RIGHTS PORTAL -->
-<section id="local-governance" style="padding:55px 20px;background:#f4f7fc;">
-<div style="max-width:1150px;margin:auto;">
 
-<div style="text-align:center;margin-bottom:30px;">
-<span style="color:#168b85;font-weight:bold;">LOCAL GOVERNANCE • PUBLIC ACCOUNTABILITY</span>
-<h2 style="color:#102b50;">Your Block, District & Panchayat</h2>
-<p>Know your local government, development works, public services and citizen rights.</p>
+<div class="topbar">
+  <span>📍 Giridih, Jharkhand, India</span>
+  <span>Citizen Information • Education • Employment • Public Awareness</span>
 </div>
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>🏘️ Gram Panchayat</h3>
-<p>Find Panchayat profile, elected representatives, Gram Sabha information, local works and public updates.</p>
-<a href="https://meripanchayat.gov.in/" target="_blank" rel="noopener">Meri Panchayat Portal →</a>
-</div>
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>📊 eGramSwaraj</h3>
-<p>Explore Panchayat development plans, works, accounting, expenditure and progress reports.</p>
-<a href="https://egramswaraj.gov.in/" target="_blank" rel="noopener">Open eGramSwaraj →</a>
-</div>
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>🗺️ Gram Manchitra</h3>
-<p>Explore village-level geographic planning and development information.</p>
-<a href="https://grammanchitra.gov.in/" target="_blank" rel="noopener">Open Gram Manchitra →</a>
-</div>
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>📋 Panchayat Nirnay</h3>
-<p>Find information about Panchayat meetings and resolutions.</p>
-<a href="https://panchayat.gov.in/" target="_blank" rel="noopener">Ministry of Panchayati Raj →</a>
-</div>
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>🏢 Block & District Services</h3>
-<p>Find block offices, district administration, official notices, contacts and public services.</p>
-<a href="https://giridih.nic.in/" target="_blank" rel="noopener">Giridih District Portal →</a>
-</div>
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>🏛️ Jharkhand Government</h3>
-<p>Access state departments, government schemes, notifications and official services.</p>
-<a href="https://jharkhand.gov.in/" target="_blank" rel="noopener">Jharkhand State Portal →</a>
-</div>
-
-</div>
-
-<!-- COMPLAINT AND HELPLINE SECTION -->
-<div style="margin-top:45px;">
-<h2 style="color:#102b50;">📢 Complaints, Helplines & Citizen Support</h2>
-<p>Use the appropriate official channel. Keep complaint numbers and supporting records safe.</p>
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>⚖️ Government Complaint</h3>
-<p>Submit public service grievances and track their status.</p>
-<a href="https://pgportal.gov.in/" target="_blank" rel="noopener">CPGRAMS Complaint Portal →</a>
-</div>
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>🚨 Emergency Helpline</h3>
-<p><b>112</b> – National emergency response.</p>
-<a href="https://112.gov.in/" target="_blank" rel="noopener">Emergency Services →</a>
-</div>
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>💻 Cyber Crime Complaint</h3>
-<p><b>1930</b> – Report financial cyber fraud quickly.</p>
-<a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">Cyber Crime Portal →</a>
-</div>
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>👧 Child Helpline</h3>
-<p><b>1098</b> – Child protection and assistance.</p>
-<a href="https://www.childlineindia.org/" target="_blank" rel="noopener">Child Protection Information →</a>
-</div>
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>📄 RTI & Information Rights</h3>
-<p>Understand how to request public information from eligible public authorities.</p>
-<a href="https://rtionline.gov.in/" target="_blank" rel="noopener">RTI Online →</a>
-</div>
-
-<div style="background:white;padding:20px;border-radius:13px;">
-<h3>🛡️ Know Your Rights</h3>
-<p>Understand public services, official fees, receipts, grievance procedures and accountability.</p>
-<a href="https://nalsa.gov.in/" target="_blank" rel="noopener">Free Legal Aid – NALSA →</a>
-</div>
-
-</div>
-</div>
-
-<div style="margin-top:25px;background:#e5f2ff;padding:20px;border-radius:12px;color:#24466d;">
-<b>Fight corruption through lawful channels.</b>
-<p>Ask for official fee details and receipts. Preserve application acknowledgements and evidence. Use the appropriate vigilance, grievance or anti-corruption authority. Never threaten anyone, publish unverified allegations or share private information publicly.</p>
-</div>
-
-</div>
-</section>
-  
-  
-</div></section>
-<div class="strip"><div class="container strip-inner">
-<div class="strip-item"><span class="strip-icon">✓</span><span><b>Simple process guidance</b><small>Understand each step clearly</small></span></div>
-<div class="strip-item"><span class="strip-icon">₹</span><span><b>Transparent service charges</b><small>Know assistance fees separately</small></span></div>
-<div class="strip-item"><span class="strip-icon">⌂</span><span><b>Local citizen focus</b><small>Serving Giridih and nearby areas</small></span></div>
-</div></div>
-<section class="services" id="services"><div class="container"><div class="section-head"><span class="kicker">Services & assistance</span><h2>One place to understand your online service needs.</h2><p>We provide information and application assistance where available. Eligibility, official fees, processing and final decisions remain with the relevant department or institution.</p></div>
-<div class="cards">
-<article class="card"><div class="card-icon">🪪</div><h3>Voter ID services</h3><p>Guidance for new voter registration, correction of details, address changes, electoral-roll information and application tracking.</p><a href="#contact">Enquire about Voter ID</a></article>
-<article class="card"><div class="card-icon">🆔</div><h3>Aadhaar assistance</h3><p>Understand demographic update requirements, appointment steps and how to locate authorised Aadhaar enrolment or update centres.</p><a href="#contact">Enquire about Aadhaar</a></article>
-<article class="card"><div class="card-icon">🛂</div><h3>Passport assistance</h3><p>Guidance on online passport applications, document checklists, appointment booking and application status.</p><a href="#contact">Enquire about passport</a></article>
-<article class="card"><div class="card-icon">🏦</div><h3>Bank account opening</h3><p>Understand account options, KYC requirements and official bank application channels. Account opening is subject to bank approval.</p><a href="#contact">Enquire about banking</a></article>
-<article class="card"><div class="card-icon">📜</div><h3>Certificates & records</h3><p>Guidance on caste, income, residence, birth, death and other certificate application processes where available.</p><a href="#contact">Enquire about certificates</a></article>
-<article class="card"><div class="card-icon">💳</div><h3>PAN card services</h3><p>Help understanding PAN application, correction, supporting documents and official service providers.</p><a href="#contact">Enquire about PAN</a></article>
-<article class="card"><div class="card-icon">🎓</div><h3>Student & education services</h3><p>Assistance navigating scholarship portals, exam forms, admissions, results and education-related documents.</p><a href="#contact">Enquire about student services</a></article>
-<article class="card"><div class="card-icon">🌱</div><h3>Government schemes</h3><p>Information about scheme eligibility, required documents and official application routes for citizens.</p><a href="#contact">Enquire about schemes</a></article>
-<article class="card"><div class="card-icon">📢</div><h3>RTI & grievance guidance</h3><p>Basic guidance for understanding RTI procedures, drafting a request and using official public grievance channels.</p><a href="#contact">Enquire about RTI support</a></article>
-</div></div></section>
-<section id="how"><div class="container"><div class="section-head"><span class="kicker">How it works</span><h2>Support that keeps you informed and in control.</h2><p>We believe citizens should understand the process, the charges and the next steps before proceeding.</p></div>
-<div class="process-grid">
-<div class="process"><span class="process-no">01 / DISCUSS</span><h3>Tell us what you need</h3><p>Share a general description of the service. We help identify the relevant official portal, process and likely documents.</p><div class="line"></div></div>
-<div class="process"><span class="process-no">02 / PREPARE</span><h3>Understand the requirements</h3><p>Review the document checklist and form details. You remain responsible for checking and approving your information.</p><div class="line"></div></div>
-<div class="process"><span class="process-no">03 / FOLLOW UP</span><h3>Track through official channels</h3><p>Keep your acknowledgement number and check progress through the official portal or responsible office.</p><div class="line"></div></div>
-</div></div></section>
-<section class="awareness" id="awareness"><div class="container"><div class="section-head"><span class="kicker">Citizen awareness & accountability</span><h2>Informed citizens make stronger communities.</h2><p>Awareness helps people recognise unfair demands, protect personal information and use lawful channels to seek accountability.</p></div>
-<div class="awareness-grid">
-<div class="awareness-card"><h3>Know the official fee</h3><p>Check the fee published by the department or institution. Ask for a receipt for every legitimate payment and keep a copy.</p></div>
-<div class="awareness-card"><h3>Keep records and proof</h3><p>Save application references, acknowledgements, receipts, dates and relevant communications. These can help with a lawful follow-up.</p></div>
-<div class="awareness-card"><h3>Use grievance channels</h3><p>Where you face delay or misconduct, consider the appropriate official grievance, vigilance or anti-corruption channel.</p></div>
-<div class="awareness-card"><h3>Protect your personal data</h3><p>Never disclose OTPs, passwords, PINs or sensitive identity and banking information to unknown persons or unofficial agents.</p></div>
-</div>
-<div class="commitment"><strong>Our promise:</strong> Honest guidance, clearly disclosed assistance charges, respect for citizens and zero tolerance for unofficial payments or false guarantees. We support awareness and lawful action — never intimidation or unverified allegations.</div>
-</div></section>
-<!-- LATEST UPDATES SECTION -->
-<section id="latest-updates" style="background:#f5f8fc;">
-  <div class="wrap">
-
-    <div class="section-head">
-      <span class="kicker">News • Knowledge • Awareness</span>
-      <h2>Latest Updates & Citizen Awareness</h2>
-      <p>Important information, educational videos, posters and useful links for citizens.</p>
+<header>
+<div class="nav">
+  <a class="brand" href="#home">
+    <div class="logo">न</div>
+    <div>
+      <strong>NAGRIK SAHAYATA</strong>
+      <small>ONLINE SERVICES • CITIZEN AWARENESS</small>
     </div>
+  </a>
 
-    <div class="cards">
+  <button class="menu-btn" onclick="toggleMenu()">☰ Menu</button>
 
-      <!-- POSTER -->
-      <div class="aware" style="background:white;color:#172536;">
-        <h3>📢 Citizen Awareness Poster</h3>
-        <p>Know your rights. Ask for official receipts. Avoid unofficial payments.</p>
-        <a href="https://pgportal.gov.in/"
-           target="_blank" rel="noopener">
-          Visit Grievance Portal →
-        </a>
-      </div>
+  <nav id="mainNav">
+    <a href="#services">Services</a>
+    <a href="#students">Students</a>
+    <a href="#careers">Jobs</a>
+    <a href="#exams">Exams</a>
+    <a href="#panchayat">Panchayat</a>
+    <a href="#farmers">Farmers</a>
+    <a href="#news">Updates</a>
+    <a href="#helplines">Helplines</a>
+    <a class="nav-btn" href="#contact">Get Assistance</a>
+  </nav>
+</div>
+</header>
 
-      <!-- YOUTUBE VIDEO -->
-      <div class="aware" style="background:white;color:#172536;">
-        <h3>▶ Educational Video</h3>
-        <p>Watch useful government services and citizen awareness videos.</p>
-        <a href="https://www.youtube.com/"
-           target="_blank" rel="noopener">
-          Watch on YouTube →
-        </a>
-      </div>
+<main>
 
-      <!-- ARTICLE -->
-      <div class="aware" style="background:white;color:#172536;">
-        <h3>📄 RTI Information</h3>
-        <p>Learn how to request information from public authorities.</p>
-        <a href="https://rtionline.gov.in/"
-           target="_blank" rel="noopener">
-          Read RTI Information →
-        </a>
-      </div>
-
-      <!-- GOVERNMENT LINKS -->
-      <div class="aware" style="background:white;color:#172536;">
-        <h3>🌐 Government Services</h3>
-        <p>Find useful government services and online facilities.</p>
-        <a href="https://services.india.gov.in/"
-           target="_blank" rel="noopener">
-          Explore Services →
-        </a>
-      </div>
-
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="container hero-grid">
+  <div>
+    <span class="kicker">● CITIZEN-FIRST DIGITAL ASSISTANCE</span>
+    <h1>Making public services <span>simpler for every citizen.</span></h1>
+    <p>
+      Discover official government portals, student opportunities,
+      jobs, examinations, farmer schemes, Panchayat information
+      and citizen support — all in one place.
+    </p>
+    <div class="hero-actions">
+      <a class="btn" href="#services">Explore Services →</a>
+      <a class="btn btn-light" href="#rights">Know Your Rights</a>
     </div>
   </div>
-</section>
-<!-- END LATEST UPDATES -->
-  <div class="container"><div class="section-head"><span class="kicker">Need clarity?</span><h2>Frequently asked questions</h2><p>Important information before you use an assistance service.</p></div><div class="faq-list">
-<details><summary>Is Nagrik Sahayata a government website?</summary><p>No. Nagrik Sahayata is an independent citizen assistance and awareness initiative based in Giridih, Jharkhand. It is not a government department and is not affiliated with UIDAI, the Election Commission of India, Passport Seva, any bank or other government authority.</p></details>
-<details><summary>Can you guarantee approval of my application?</summary><p>No. We can help explain procedures and documentation, but acceptance, rejection, eligibility and processing time are decided by the relevant government department, bank or authorised institution.</p></details>
-<details><summary>Will I have to pay a government fee and an assistance fee?</summary><p>Any applicable official fee is separate from any assistance charge. Both should be explained clearly before proceeding. Verify official fees independently and always request a receipt.</p></details>
-<details><summary>Can I share my Aadhaar number, OTP or bank PIN here?</summary><p>No. Do not submit OTPs, passwords, PINs, full Aadhaar details or sensitive banking information through this website, ordinary email or messaging. Use secure official portals and authorised centres.</p></details>
-<details><summary>How can I raise a complaint about corruption or delay?</summary><p>Keep relevant evidence and use the responsible department’s official grievance, vigilance or anti-corruption mechanism. Avoid sharing unverified allegations publicly and prioritise your safety.</p></details>
-</div></div></section>
-<!-- GOVERNMENT ONLINE SERVICES SECTION -->
-<section id="government-services" style="padding:50px 20px;background:#f4f7fc;font-family:Arial,sans-serif;">
-  <div style="max-width:1100px;margin:auto;">
-    <h2 style="text-align:center;color:#102b50;">Government Online Services</h2>
-    <p style="text-align:center;color:#58677b;">Important Government Portals – India & Jharkhand</p>
-
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px;">
-
-      <a href="https://www.passportindia.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>Passport Services</h3><p>Passport application and renewal</p>
-        <b>Visit Official Website →</b>
-      </a>
-
-      <a href="https://uidai.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>Aadhaar Services</h3><p>Aadhaar update and related services</p>
-        <b>Visit Official Website →</b>
-      </a>
-
-      <a href="https://www.incometax.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>PAN & Income Tax</h3><p>PAN and income tax services</p>
-        <b>Visit Official Website →</b>
-      </a>
-
-      <a href="https://voters.eci.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>Voter Services</h3><p>Voter ID registration and correction</p>
-        <b>Visit Official Website →</b>
-      </a>
-
-      <a href="https://parivahan.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>Driving Licence & Vehicle</h3><p>Driving licence and vehicle services</p>
-        <b>Visit Official Website →</b>
-      </a>
-
-      <a href="https://jharsewa.jharkhand.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>Jharsewa Jharkhand</h3><p>Caste, income, residence certificates and services</p>
-        <b>Visit Official Website →</b>
-      </a>
-
-      <a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>DigiLocker</h3><p>Digital documents and certificates</p>
-        <b>Visit Official Website →</b>
-      </a>
-
-      <a href="https://web.umang.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>UMANG</h3><p>Access multiple government services</p>
-        <b>Visit Official Website →</b>
-      </a>
-
-      <a href="https://rtionline.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>RTI Online</h3><p>Submit RTI applications</p>
-        <b>Visit Official Website →</b>
-      </a>
-
-      <a href="https://pgportal.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>Public Grievance</h3><p>Submit government complaints</p>
-        <b>Visit Official Website →</b>
-      </a>
-
-      <a href="https://services.india.gov.in/" target="_blank" rel="noopener" style="text-decoration:none;background:white;padding:22px;border-radius:12px;color:#12345a;box-shadow:0 3px 12px #0001;">
-        <h3>National Government Services</h3><p>Find central and state services</p>
-        <b>Visit Official Website →</b>
-      </a>
-
+  <div class="hero-info">
+    <h3>Your Citizen Information Centre</h3>
+    <p>Find the right official portal for your requirement.</p>
+    <div class="hero-points">
+      <div class="hero-point">🎓 Student support</div>
+      <div class="hero-point">💼 Jobs & career</div>
+      <div class="hero-point">🌾 Farmer services</div>
+      <div class="hero-point">🏘️ Local governance</div>
+      <div class="hero-point">📝 Exam updates</div>
+      <div class="hero-point">⚖️ Citizen rights</div>
     </div>
   </div>
-
-  
-<!-- ==========================================
- NAGRIK SAHAYATA - STUDENT, JOB, EXAM & FARMER
- Add this complete section before </body>
-========================================== -->
-
-<style>
-.ns-extra{padding:45px 18px;background:#f4f7fc;font-family:Arial,sans-serif}
-.ns-wrap{max-width:1150px;margin:auto}
-.ns-heading{text-align:center;margin-bottom:28px}
-.ns-heading h2{color:#102b50;font-size:27px}
-.ns-heading p{color:#64748b}
-.ns-group{margin:35px 0}
-.ns-group h2{color:#102b50;border-left:5px solid #2877d8;padding-left:12px}
-.ns-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.ns-card{background:white;padding:19px;border-radius:13px;box-shadow:0 3px 14px #102b5010;border:1px solid #e5eaf2}
-.ns-card h3{font-size:17px;color:#12345a;margin:0 0 9px}
-.ns-card p{font-size:13px;line-height:1.6;color:#64748b}
-.ns-card a{display:inline-block;margin-top:8px;color:#1768c5;font-weight:bold;text-decoration:none;font-size:13px}
-.ns-card a:hover{text-decoration:underline}
-.ns-note{background:#eaf3ff;padding:15px;border-radius:10px;color:#24466d;font-size:13px;line-height:1.6}
-</style>
-
-<section class="ns-extra" id="student-jobs-exams">
-<div class="ns-wrap">
-
-<div class="ns-heading">
-<h2>Student, Career & Farmer Information Centre</h2>
-<p>Education • Employment • Examinations • Agriculture • Government Updates</p>
-</div>
-
-<!-- STUDENT CORNER -->
-<div class="ns-group" id="student-corner">
-<h2>🎓 Student Corner – Education & Scholarship</h2>
-<div class="ns-grid">
-
-<div class="ns-card">
-<h3>National Scholarship Portal</h3>
-<p>Central government scholarships. Check scheme, eligibility, dates and apply.</p>
-<a href="https://scholarships.gov.in/" target="_blank" rel="noopener">Open Scholarship Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand e-Kalyan</h3>
-<p>Jharkhand post-matric and other state scholarship information and applications.</p>
-<a href="https://ekalyan.cgg.gov.in/" target="_blank" rel="noopener">Open e-Kalyan →</a>
-</div>
-
-<div class="ns-card">
-<h3>UGC Student Corner</h3>
-<p>Fellowships, scholarships, student facilities and higher education information.</p>
-<a href="https://www.ugc.gov.in/Home/student_Corner" target="_blank" rel="noopener">Visit UGC →</a>
-</div>
-
-<div class="ns-card">
-<h3>Academic Bank of Credits</h3>
-<p>Academic credit account and related student services.</p>
-<a href="https://www.abc.gov.in/" target="_blank" rel="noopener">Open ABC Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>DigiLocker</h3>
-<p>Access available digital marksheets, certificates and documents.</p>
-<a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener">Open DigiLocker →</a>
-</div>
-
-<div class="ns-card">
-<h3>SWAYAM Online Courses</h3>
-<p>Online courses and learning resources for students.</p>
-<a href="https://swayam.gov.in/" target="_blank" rel="noopener">Explore Courses →</a>
-</div>
-
-<div class="ns-card">
-<h3>Education Loan – Vidya Lakshmi</h3>
-<p>Explore education loan information and application facilities.</p>
-<a href="https://www.vidyalakshmi.co.in/" target="_blank" rel="noopener">Visit Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>AICTE</h3>
-<p>Technical education notices, student schemes and institutional information.</p>
-<a href="https://www.aicte-india.org/" target="_blank" rel="noopener">Visit AICTE →</a>
-</div>
-
-</div>
-</div>
-
-<!-- JOBS -->
-<div class="ns-group" id="job-corner">
-<h2>💼 Jobs & Recruitment</h2>
-<div class="ns-grid">
-
-<div class="ns-card">
-<h3>National Career Service</h3>
-<p>Government and private jobs, career guidance, job fairs and counselling.</p>
-<a href="https://www.ncs.gov.in/" target="_blank" rel="noopener">Find Jobs →</a>
-</div>
-
-<div class="ns-card">
-<h3>UPSC Recruitment</h3>
-<p>Civil Services and other Union Public Service Commission recruitment notices.</p>
-<a href="https://upsc.gov.in/" target="_blank" rel="noopener">UPSC Official Website →</a>
-</div>
-
-<div class="ns-card">
-<h3>JPSC Recruitment</h3>
-<p>Jharkhand state government competitive examinations and vacancies.</p>
-<a href="https://jpsc.gov.in/" target="_blank" rel="noopener">JPSC Official Website →</a>
-</div>
-
-<div class="ns-card">
-<h3>SSC Recruitment</h3>
-<p>SSC CGL, CHSL, MTS, GD, CPO and other recruitment examinations.</p>
-<a href="https://ssc.gov.in/" target="_blank" rel="noopener">SSC Official Website →</a>
-</div>
-
-<div class="ns-card">
-<h3>Railway Recruitment</h3>
-<p>Railway recruitment application and notification information.</p>
-<a href="https://www.rrbapply.gov.in/" target="_blank" rel="noopener">RRB Apply →</a>
-</div>
-
-<div class="ns-card">
-<h3>Banking Jobs – IBPS</h3>
-<p>IBPS banking recruitment examinations and notifications.</p>
-<a href="https://www.ibps.in/" target="_blank" rel="noopener">IBPS Official Website →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand Government Portal</h3>
-<p>Find state departments, official announcements and government information.</p>
-<a href="https://jharkhand.gov.in/" target="_blank" rel="noopener">Jharkhand Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>Giridih District Recruitment</h3>
-<p>Local district recruitment notices, results and official advertisements.</p>
-<a href="https://giridih.nic.in/notice_category/recruitment/" target="_blank" rel="noopener">Giridih Recruitment →</a>
-</div>
-
-</div>
-</div>
-
-<!-- INTERNSHIP -->
-<div class="ns-group" id="internship-corner">
-<h2>🧪 Internship, Apprenticeship & Training</h2>
-<div class="ns-grid">
-
-<div class="ns-card">
-<h3>AICTE National Internship Portal</h3>
-<p>Explore internships from participating organisations and government initiatives.</p>
-<a href="https://internship.aicte-india.org/" target="_blank" rel="noopener">Find Internships →</a>
-</div>
-
-<div class="ns-card">
-<h3>NATS Apprenticeship</h3>
-<p>Graduate and diploma apprenticeship training opportunities.</p>
-<a href="https://nats.education.gov.in/" target="_blank" rel="noopener">Apply for Apprenticeship →</a>
-</div>
-
-<div class="ns-card">
-<h3>National Career Service</h3>
-<p>Internships, skill courses, career counselling and employment services.</p>
-<a href="https://www.ncs.gov.in/" target="_blank" rel="noopener">Explore Opportunities →</a>
-</div>
-
-<div class="ns-card">
-<h3>Skill India Digital</h3>
-<p>Explore skill development and vocational learning programmes.</p>
-<a href="https://www.skillindiadigital.gov.in/" target="_blank" rel="noopener">Explore Skill Training →</a>
-</div>
-
-<div class="ns-card">
-<h3>CSIR</h3>
-<p>Research organisation information, laboratories and official career notices.</p>
-<a href="https://www.csir.res.in/" target="_blank" rel="noopener">Visit CSIR →</a>
-</div>
-
-<div class="ns-card">
-<h3>ICAR</h3>
-<p>Agricultural research, education and official opportunities.</p>
-<a href="https://icar.org.in/" target="_blank" rel="noopener">Visit ICAR →</a>
-</div>
-
-</div>
-</div>
-
-<!-- EXAM -->
-<div class="ns-group" id="exam-corner">
-<h2>📝 Competitive Exams, Admit Cards & Results</h2>
-<div class="ns-grid">
-
-<div class="ns-card">
-<h3>National Testing Agency</h3>
-<p>JEE, NEET, CUET, UGC-NET, CSIR-NET and other examinations.</p>
-<a href="https://www.nta.ac.in/" target="_blank" rel="noopener">NTA Official Website →</a>
-</div>
-
-<div class="ns-card">
-<h3>CSIR-UGC NET</h3>
-<p>Life Sciences and other science subject examination updates through NTA.</p>
-<a href="https://csirnet.nta.ac.in/" target="_blank" rel="noopener">CSIR NET Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand Academic Council</h3>
-<p>Class 10, Class 12, exam forms, date sheets, results and notices.</p>
-<a href="https://jac.jharkhand.gov.in/" target="_blank" rel="noopener">JAC Official Website →</a>
-</div>
-
-<div class="ns-card">
-<h3>JAC Exam Notices</h3>
-<p>Exam programmes, important notices and academic announcements.</p>
-<a href="https://jac.jharkhand.gov.in/jac/notice.html" target="_blank" rel="noopener">View Exam Notices →</a>
-</div>
-
-<div class="ns-card">
-<h3>JPSC Examinations</h3>
-<p>State civil services and other examination notifications.</p>
-<a href="https://jpsc.gov.in/" target="_blank" rel="noopener">View JPSC Exams →</a>
-</div>
-
-<div class="ns-card">
-<h3>SSC Examinations</h3>
-<p>Examination calendars, application notices, admit cards and results.</p>
-<a href="https://ssc.gov.in/" target="_blank" rel="noopener">View SSC Updates →</a>
-</div>
-
-<div class="ns-card">
-<h3>UPSC Examinations</h3>
-<p>Civil Services, NDA, CDS, CAPF and other examinations.</p>
-<a href="https://upsc.gov.in/" target="_blank" rel="noopener">View UPSC Updates →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand Entrance Exams</h3>
-<p>State entrance examinations and counselling information.</p>
-<a href="https://jceceb.jharkhand.gov.in/" target="_blank" rel="noopener">JCECEB Portal →</a>
-</div>
-
-</div>
-</div>
-
-<!-- FARMER -->
-<div class="ns-group" id="farmer-corner">
-<h2>🌾 Farmer Corner – Agriculture & Rural Services</h2>
-<div class="ns-grid">
-
-<div class="ns-card">
-<h3>PM-KISAN</h3>
-<p>Farmer registration, e-KYC, beneficiary status and instalment information.</p>
-<a href="https://pmkisan.gov.in/" target="_blank" rel="noopener">PM-KISAN Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand Kisan Call Centre</h3>
-<p>For agriculture advice and complaints about crops, seeds, fertiliser, irrigation and schemes.</p>
-<p><b>Toll-free: 1800-123-1136</b><br>10 AM–5 PM, Monday–Saturday.</p>
-<a href="https://kccjharkhand.in/" target="_blank" rel="noopener">Open Farmer Help Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand Agriculture Department</h3>
-<p>State agriculture schemes, department notices and farmer information.</p>
-<a href="https://jharkhand.gov.in/agriculture" target="_blank" rel="noopener">Visit Department →</a>
-</div>
-
-<div class="ns-card">
-<h3>PM Fasal Bima Yojana</h3>
-<p>Crop insurance information, enrolment and claim-related guidance.</p>
-<a href="https://pmfby.gov.in/" target="_blank" rel="noopener">Crop Insurance Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>Soil Health Card</h3>
-<p>Soil testing and soil health information for agricultural land.</p>
-<a href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener">Soil Health Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>e-NAM Agriculture Market</h3>
-<p>Online agricultural market and mandi-related information.</p>
-<a href="https://www.enam.gov.in/" target="_blank" rel="noopener">Visit e-NAM →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand Horticulture</h3>
-<p>Horticulture programmes and related state department information.</p>
-<a href="https://horticulture.jharkhand.gov.in/" target="_blank" rel="noopener">Visit Horticulture →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand Fisheries</h3>
-<p>Fisheries department information and related opportunities.</p>
-<a href="http://jharkhandfisheries.org/" target="_blank" rel="noopener">Visit Fisheries →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand Krishi Rin Mafi</h3>
-<p>Visit the state portal for loan waiver scheme information and status.</p>
-<a href="https://jkrmy.jharkhand.gov.in/" target="_blank" rel="noopener">Open Loan Waiver Portal →</a>
-</div>
-
-</div>
-</div>
-
-<!-- NEWS -->
-<div class="ns-group" id="news-corner">
-<h2>📰 Latest News & Official Government Updates</h2>
-<div class="ns-grid">
-
-<div class="ns-card">
-<h3>Giridih District News</h3>
-<p>District notices, recruitment, tenders, announcements and local updates.</p>
-<a href="https://giridih.nic.in/" target="_blank" rel="noopener">Giridih Official News →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand Information Department</h3>
-<p>Government press releases and official state information.</p>
-<a href="https://jharkhand.jharkhand.gov.in/iprd" target="_blank" rel="noopener">Jharkhand IPRD →</a>
-</div>
-
-<div class="ns-card">
-<h3>Press Information Bureau</h3>
-<p>Central government press releases, announcements and policy updates.</p>
-<a href="https://pib.gov.in/" target="_blank" rel="noopener">PIB Official News →</a>
-</div>
-
-<div class="ns-card">
-<h3>India Government Services</h3>
-<p>Discover government services, schemes and official portals.</p>
-<a href="https://services.india.gov.in/" target="_blank" rel="noopener">National Services Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>Jharkhand State Portal</h3>
-<p>State government departments, notices and public services.</p>
-<a href="https://jharkhand.gov.in/" target="_blank" rel="noopener">Visit State Portal →</a>
-</div>
-
-<div class="ns-card">
-<h3>MyGov India</h3>
-<p>Government campaigns, citizen participation and public announcements.</p>
-<a href="https://www.mygov.in/" target="_blank" rel="noopener">Visit MyGov →</a>
-</div>
-
-</div>
-</div>
-
-<div class="ns-note">
-<b>Important Citizen Notice:</b> Nagrik Sahayata is an independent citizen information platform and is not a government department. Links redirect visitors to external websites. Always verify the latest notification, eligibility, dates, documents and fees on the official portal before applying. Never pay an unknown agent or share OTP, password or PIN.
-</div>
-
 </div>
 </section>
-  
+
+<div class="trust">
+<div class="container trust-grid">
+  <div class="trust-item"><b>✓</b>Official portal links</div>
+  <div class="trust-item"><b>₹</b>Fee awareness</div>
+  <div class="trust-item"><b>◎</b>Citizen information</div>
+  <div class="trust-item"><b>🔒</b>Privacy awareness</div>
+</div>
+</div>
+
+<!-- SEARCH AND MAIN SERVICES -->
+<section class="content-section" id="services">
+<div class="container">
+  <div class="section-head">
+    <span class="eyebrow">Explore the portal</span>
+    <h2>All Services & Information</h2>
+    <p>Search for a service or choose a category below.</p>
+  </div>
+
+  <div class="searchbar">
+    <input id="serviceSearch" type="search" placeholder="Search: Aadhaar, scholarship, jobs, pension, farmer..." oninput="filterCards()">
+    <button onclick="filterCards()">Search</button>
+  </div>
+
+  <div class="category-row">
+    <button class="filter-btn active" onclick="showCategory('all',this)">All</button>
+    <button class="filter-btn" onclick="showCategory('citizen',this)">Citizen</button>
+    <button class="filter-btn" onclick="showCategory('student',this)">Students</button>
+    <button class="filter-btn" onclick="showCategory('career',this)">Jobs</button>
+    <button class="filter-btn" onclick="showCategory('exam',this)">Exams</button>
+    <button class="filter-btn" onclick="showCategory('farmer',this)">Farmers</button>
+    <button class="filter-btn" onclick="showCategory('local',this)">Panchayat</button>
+  </div>
+
+  <div class="cards" id="mainCards">
+    <article class="card" data-category="citizen">
+      <div class="card-icon">🪪</div><h3>Aadhaar Services</h3>
+      <p>Official Aadhaar updates, enrolment information and services.</p>
+      <a href="https://uidai.gov.in/" target="_blank" rel="noopener">UIDAI Official Portal →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">🛂</div><h3>Passport Services</h3>
+      <p>Passport application, renewal, appointments and status.</p>
+      <a href="https://www.passportindia.gov.in/" target="_blank" rel="noopener">Passport Seva →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">📄</div><h3>Jharsewa Certificates</h3>
+      <p>Caste, income, residence, birth, death and other services.</p>
+      <a href="https://jharsewa.jharkhand.gov.in/" target="_blank" rel="noopener">Jharsewa Portal →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">🗳️</div><h3>Voter ID Services</h3>
+      <p>New voter registration, correction and voter information.</p>
+      <a href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Voters Service Portal →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">🚘</div><h3>Driving Licence & Vehicle</h3>
+      <p>Driving licence, registration, renewal and transport services.</p>
+      <a href="https://parivahan.gov.in/" target="_blank" rel="noopener">Parivahan →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">🏦</div><h3>PAN & Income Tax</h3>
+      <p>PAN services, income tax information and e-filing.</p>
+      <a href="https://www.incometax.gov.in/" target="_blank" rel="noopener">Income Tax Portal →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">📱</div><h3>DigiLocker</h3>
+      <p>Access available digital certificates and documents.</p>
+      <a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener">DigiLocker →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">🏛️</div><h3>UMANG Services</h3>
+      <p>Access multiple central and state government services.</p>
+      <a href="https://web.umang.gov.in/" target="_blank" rel="noopener">UMANG →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">🍚</div><h3>Ration Card – Jharkhand</h3>
+      <p>Public distribution and ration card related information.</p>
+      <a href="https://aahar.jharkhand.gov.in/" target="_blank" rel="noopener">Aahar Jharkhand →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">🗺️</div><h3>Jharkhand Land Records</h3>
+      <p>Access land record and revenue-related information.</p>
+      <a href="https://jharbhoomi.jharkhand.gov.in/" target="_blank" rel="noopener">Jharbhoomi →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">👵</div><h3>Pension Information</h3>
+      <p>Explore social security and pension-related state services.</p>
+      <a href="https://jharsewa.jharkhand.gov.in/" target="_blank" rel="noopener">Jharkhand e-District →</a>
+    </article>
+    <article class="card" data-category="citizen">
+      <div class="card-icon">📢</div><h3>Public Grievance</h3>
+      <p>Submit eligible public service grievances and track them.</p>
+      <a href="https://pgportal.gov.in/" target="_blank" rel="noopener">CPGRAMS →</a>
+    </article>
+  </div>
+  <div class="no-results" id="noResults">No matching service found. Try another search.</div>
+</div>
 </section>
 
-<!-- IMPORTANT DISCLAIMER -->
-<section style="padding:25px 20px;background:#102b50;color:white;text-align:center;font-family:Arial,sans-serif;">
-  <h3>Nagrik Sahayata – Citizen Support Portal</h3>
-  <p>Independent citizen information and assistance platform for Giridih, Jharkhand.</p>
-  <p>This is not an official government website. Always verify information and fees on the relevant official portal.</p>
-  <p>Never share your OTP, password, PIN or banking details with anyone.</p>
-  <p>© 2026 Nagrik Sahayata. All Rights Reserved.</p>
+<!-- STUDENT -->
+<section class="content-section" id="students" style="background:#fff">
+<div class="container">
+  <div class="section-head">
+    <span class="eyebrow">Education & learning</span>
+    <h2>🎓 Student Corner</h2>
+    <p>Scholarships, admissions, education, certificates and learning opportunities.</p>
+  </div>
+  <div class="cards">
+    <article class="card"><div class="card-icon">🎓</div><h3>National Scholarship Portal</h3><p>Central scholarship schemes, eligibility and application.</p><a href="https://scholarships.gov.in/" target="_blank" rel="noopener">Apply / Check Notices →</a></article>
+    <article class="card"><div class="card-icon">📚</div><h3>Jharkhand e-Kalyan</h3><p>Jharkhand scholarship information and student applications.</p><a href="https://ekalyan.cgg.gov.in/" target="_blank" rel="noopener">e-Kalyan Portal →</a></article>
+    <article class="card"><div class="card-icon">🏫</div><h3>JAC Board</h3><p>Class 10 and 12 notices, examinations and results.</p><a href="https://jac.jharkhand.gov.in/" target="_blank" rel="noopener">JAC Official Website →</a></article>
+    <article class="card"><div class="card-icon">🎯</div><h3>JAC Examination Portal</h3><p>Check available examination-related services and notices.</p><a href="https://jacexamportal.in/" target="_blank" rel="noopener">Open Exam Portal →</a></article>
+    <article class="card"><div class="card-icon">🏛️</div><h3>UGC</h3><p>Higher education, student information and university notices.</p><a href="https://www.ugc.gov.in/" target="_blank" rel="noopener">UGC Website →</a></article>
+    <article class="card"><div class="card-icon">💳</div><h3>Guruji Student Credit Card</h3><p>Explore the Jharkhand student credit-card programme.</p><a href="https://gscc.jharkhand.gov.in/" target="_blank" rel="noopener">Official Portal →</a></article>
+    <article class="card"><div class="card-icon">📖</div><h3>SWAYAM Courses</h3><p>Online courses and learning resources.</p><a href="https://swayam.gov.in/" target="_blank" rel="noopener">Explore Courses →</a></article>
+    <article class="card"><div class="card-icon">📂</div><h3>Academic Bank of Credits</h3><p>Academic credit services and information.</p><a href="https://www.abc.gov.in/" target="_blank" rel="noopener">ABC Portal →</a></article>
+    <article class="card"><div class="card-icon">🧑‍💻</div><h3>AICTE</h3><p>Technical education and student opportunities.</p><a href="https://www.aicte-india.org/" target="_blank" rel="noopener">AICTE Official →</a></article>
+  </div>
+</div>
 </section>
-  
-<section id="contact"><a href="https://wa.me/918969879584?text=Hello%2C%20I%20need%20help%20from%20Nagrik%20Sahayata"
-target="_blank"
-rel="noopener"
-style="display:inline-block;background:#25D366;color:white;padding:14px 24px;border-radius:8px;text-decoration:none;font-weight:bold;">
-💬 Chat on WhatsApp
-</a><div class="container"><div class="section-head"><span class="kicker">Contact Nagrik Sahayata</span><h2>Let’s make the next step clearer.</h2><p>Ask a general question about a service. 
+
+<!-- JOBS AND INTERNSHIPS -->
+<section class="content-section" id="careers">
+<div class="container">
+  <div class="section-head">
+    <span class="eyebrow">Career & employment</span>
+    <h2>💼 Jobs, Recruitment & Career</h2>
+    <p>Government recruitment, private employment and career guidance.</p>
+  </div>
+  <div class="cards">
+    <article class="card"><div class="card-icon">🇮🇳</div><h3>UPSC Recruitment</h3><p>Civil Services, NDA, CDS, CAPF and other examinations.</p><a href="https://upsc.gov.in/" target="_blank" rel="noopener">UPSC Official →</a></article>
+    <article class="card"><div class="card-icon">🏢</div><h3>JPSC Recruitment</h3><p>Jharkhand Public Service Commission advertisements and notices.</p><a href="https://jpsc.gov.in/" target="_blank" rel="noopener">JPSC Official →</a></article>
+    <article class="card"><div class="card-icon">📋</div><h3>JSSC Recruitment</h3><p>Jharkhand Staff Selection Commission vacancies and examinations.</p><a href="https://jssc.nic.in/" target="_blank" rel="noopener">JSSC Official →</a></article>
+    <article class="card"><div class="card-icon">🧾</div><h3>SSC Recruitment</h3><p>CGL, CHSL, MTS, GD and other recruitment notices.</p><a href="https://ssc.gov.in/" target="_blank" rel="noopener">SSC Official →</a></article>
+    <article class="card"><div c
